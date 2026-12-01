@@ -1,2 +1,2 @@
-# OCP21Developer
-repositório para estudo de certificações OCP 21
+# OCP 21 Developer
+Repositório para estudo para a certificaçao OCP 21
